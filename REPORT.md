@@ -24,5 +24,11 @@ Compared the each clients original value with the medians of their group. And th
 
 ## Part C — Support messages
 
-1. My estimate of macro-F1, and how I got it:
+1. My estimate of macro-F1, and how I got it: After removing the service labels my estimate of macro - F1 was 0.833. I divided the requests into 5 parts so that  the share of topics was approximately equal.Step by step i trained model in each part while training it on  the other 4.Then F1 I calculated seperately for each topic and took the evarage. 
 2. The words my model relies on most for each topic, and what that told me:
+Topic of Network - "weekend want", " case already", "service nothing"
+Topic of Account - "case have", "to" ,  "arrives my"
+Topic of Billing - one of the most important words were "payment" 
+Topic of Device - " router", Its easy to associate them with payment and equipment
+Its harder to understand from these phrases why the model chose the topic. Before cleaning service codes were among the most important features. After removing them macro-F1 decreased from 0.989 to 0.833.
+
